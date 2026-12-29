@@ -2,7 +2,7 @@
 
 ---
 
-Currently at [datadog][datadog], working on APM.
+Currently at [Datadog][datadog], working on APM.
 
 I used to lead the Traffic Team at [CashApp][cash], and was an Engineer and the Product Engineering Architect at [Etsy][etsy]. 
 I'm also a 2x alumn of the [Recurse Center][rc]; and perpetual work in progress. 
